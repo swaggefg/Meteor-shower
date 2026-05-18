@@ -1,0 +1,50 @@
+# Meteor Shower Configuration
+
+meteor-shower:
+  # Number of meteors per event
+  meteor-count: 15
+  # Ticks between meteor spawns (20 ticks = 1 second)
+  interval: 100
+  # Total event duration in ticks (12000 ticks = 10 minutes)
+  duration: 12000
+  # Whether the finale meteor should be a giant
+  giant-meteor-finale: true
+  # Spawn area radius around the center point
+  spawn-radius: 50
+
+damage:
+  # Damage from a regular meteor in air
+  meteor-air-damage: 6.0
+  # Damage from a regular meteor on impact
+  meteor-impact-damage: 8.0
+  # Damage from a giant meteor in air
+  giant-meteor-air-damage: 12.0
+  # Damage from a giant meteor on impact
+  giant-meteor-impact-damage: 16.0
+
+crater:
+  # Regular crater radius range (min-max, randomly selected)
+  regular-min: 3
+  regular-max: 5
+  # Giant crater radius
+  giant-radius: 8
+
+astralite:
+  # Initial wither radius around Astralite
+  initial-radius: 5
+  # Maximum wither radius
+  max-radius: 7
+  # How often (in seconds) the radius increases
+  radius-increase-interval: 30
+
+wither-zone:
+  # Base radius for giant meteor wither zone
+  base-radius: 7
+  # How often (in seconds) the zone radius increases
+  radius-increase-interval: 10
+
+guardian:
+  # Health of the guardian wither boss
+  health: 300.0
+  # Damage of the guardian wither boss
+  damage: 15.0

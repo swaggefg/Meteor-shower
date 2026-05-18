@@ -1,0 +1,23 @@
+name: MeteorShower
+version: 1.0.0
+main: com.meteor.shower.MeteorShowerPlugin
+api-version: "1.21"
+authors:
+  - MeteorTeam
+description: Meteor Shower event plugin for Minecraft
+depend:
+  - WorldEdit
+softdepend:
+  - Citizens
+  - WorldGuard
+
+permissions:
+  metrorshower.*:
+    description: All Meteor Shower permissions
+    default: op
+  metrorshower.event:
+    description: Participate in meteor shower events
+    default: true
+  metrorshower.admin:
+    description: Admin permissions for meteor shower
+    default: op
