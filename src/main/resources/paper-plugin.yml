@@ -1,0 +1,6 @@
+name: MeteorShower
+version: '${project.version}'
+main: me.swaggefg.meteorshower.MeteorShower
+api-version: '1.21'
+author: swaggefg
+description: A custom meteor shower and relic hunt event plugin.
